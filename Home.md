@@ -1,10 +1,13 @@
-![](https://github.com/Zerg-152/TFC-Grindless-MOD/blob/master/front.png?raw=true)
 
-Welcome to the TFC-Grindless-MOD wiki!
+
+# Welcome to the TFC-Grindless-MOD wiki!
+![](https://github.com/Zerg-152/TFC-Grindless-MOD/blob/master/ysyne2eq.jpg?raw=true)
 
 TFC Grindless Mod allows player to minimize some of the super grindy aspects of the Terrafirmacraft Mod for Minecraft.
 
-Basically all the gathering tasks have been pretty much replaced with something more pleasant. For example trading tools for raw materials.
+See my [Walkthrough](https://www.youtube.com/watch?v=MouN5jveUGw) on Youtube Grindless MOD allows you blast through the tech tree in about 5h only, where as in stock that would take weeks.
+
+Basically all the gathering tasks have been pretty much replaced with something more pleasant. For example trading tools for raw materials and so on.
 
 Currently Grindless MOD requires the Following:  
 
