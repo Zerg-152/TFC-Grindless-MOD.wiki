@@ -32,3 +32,9 @@ journeymap-1.7.10-5.1.0-unlimited
 TFC-Tweaks-1.7.10-0.4.0.17  
 Personalized-Recipes-1.7.10_beta-2.3.0 ?  
 
+Recommended Resourcepack:
+
+[[TFC 0.79.26] 64x & 32x Nyssa's Touch of Realism - Bugfixed 3/9/16 ](http://terrafirmacraft.com/f/topic/6252-tfc-07926-64x-32x-nyssas-touch-of-realism-bugfixed-3916/)
+
+
+
