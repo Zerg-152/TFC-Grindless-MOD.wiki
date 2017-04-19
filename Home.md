@@ -2,10 +2,9 @@ Welcome to the TFC-Grindless-MOD wiki!
 
 TFC Grindless Mod allows player to minimize some of the super grindy aspects of the Terrafirmacraft Mod for Minecraft.
 
-Basically all the gathering tasks have been pretty much removed.
+Basically all the gathering tasks have been pretty much replaced with something more pleasant. For example trading tools for raw materials.
 
-Currently 
-Grindless MOD requires the Following:  
+Currently Grindless MOD requires the Following:  
 
 [1.7.10]TerraFirmaCraft-0.79.28.908  
 HQM-The Journey-4.4.4  
