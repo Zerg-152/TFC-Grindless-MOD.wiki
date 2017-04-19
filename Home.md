@@ -1,4 +1,4 @@
-
+![](https://github.com/Zerg-152/TFC-Grindless-MOD/blob/master/front.png?raw=true)
 
 Welcome to the TFC-Grindless-MOD wiki!
 
