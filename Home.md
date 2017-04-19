@@ -11,12 +11,13 @@ Basically all the gathering tasks have been pretty much replaced with something 
 
 Currently Grindless MOD requires the Following:  
 
-[1.7.10]TerraFirmaCraft-0.79.28.908  
+Minecraft 1.7.10 - For obvious reasons
+[1.7.10]TerraFirmaCraft-0.79.28.908   
 HQM-The Journey-4.4.4  
-[1.7.10]TFCUdaryMod-0.2.31  
-[1.7.10]TerraMisc-0.11.1  
-animalcrate-0.1  
-[1.7.10]TFCAutomatedBellowsAddon-1.03  
+[1.7.10]TFCUdaryMod-0.2.31  Basically for Tucker Bag only, and this can be entirely optional or replaced with animalcrate, or if you don't want any just leave them both.
+[1.7.10]TerraMisc-0.12.1  [DL](https://www.dropbox.com/s/llnullonav6kz8o/%5B1.7.10%5DTerraMisc-0.12.1.jar?dl=0)  
+animalcrate-0.1  Optional, but is used in the quests.  
+[1.7.10]TFCAutomatedBellowsAddon-1.03  For Pottery Kiln.  
 
 Optional but recommended:  
 fastcraft-1.21  
@@ -37,4 +38,4 @@ Recommended Resourcepack:
 [[TFC 0.79.26] 64x & 32x Nyssa's Touch of Realism - Bugfixed 3/9/16 ](http://terrafirmacraft.com/f/topic/6252-tfc-07926-64x-32x-nyssas-touch-of-realism-bugfixed-3916/)
 
 
-
+![asd](https://github.com/Zerg-152/TFC-Grindless-MOD/blob/master/Book.png?raw=true)
